@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SUPER INDEX PHRASAL VERBS · NATALIA</title>
+<style>
+body{font-family:Arial,sans-serif;background:#eef4ff;margin:0;padding:20px;color:#222}
+.container{max-width:1450px;margin:auto}
+.card{background:white;padding:20px;border-radius:20px;margin-bottom:25px;box-shadow:0 4px 12px rgba(0,0,0,0.08)}
+h1,h2{color:#163b65}
+.exercise{background:#fafafa;padding:18px;border-radius:14px;margin:18px 0}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:20px;align-items:center}
+.eng{background:#dbeafe;padding:14px;border-radius:12px;font-size:18px}
+.esp{background:#f3f4f6;padding:14px;border-radius:12px;font-size:18px;color:#333}
+.help{background:#dcfce7;padding:10px;border-radius:10px;margin-top:10px}
+.tip{background:#fff8dc;padding:12px;border-left:6px solid gold;border-radius:10px}
+input,select{padding:10px;width:100%;max-width:500px;border-radius:8px;border:1px solid #ccc;margin-top:10px}
+button{padding:10px 18px;border:none;border-radius:10px;background:#2563eb;color:white;font-weight:bold;cursor:pointer;margin-top:10px;margin-right:6px}
+button:hover{background:#1d4ed8}
+.feedback{margin-top:10px;font-weight:bold}
+.good{color:green}.bad{color:red}
+.score{position:sticky;top:10px;background:#163b65;color:white;padding:14px;border-radius:14px;text-align:center;font-size:22px;margin-bottom:20px;z-index:100}
+.phase{background:#bfdbfe;padding:12px;border-radius:10px;font-weight:bold;margin-bottom:10px;font-size:20px}
+.hiddenEsp{display:none}
+.finalbtn{background:#16a34a;font-size:18px}
+.resetbtn{background:#9333ea}
+.errorBox{background:#fee2e2;padding:15px;border-radius:12px;white-space:normal}
+.vocab{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:10px}
+.word{background:#f8fbff;padding:12px;border-radius:10px;border:1px solid #dbeafe}
+.visual{font-size:28px}
+.progressbar{height:16px;background:#dbeafe;border-radius:20px;overflow:hidden;margin-top:10px}
+.progressfill{height:100%;background:#16a34a;width:0%}
+.small{font-size:14px;color:#555}
+@media(max-width:900px){.grid{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<div class="container">
+
+<div class="score">
+⭐ Puntos: <span id="score">0</span> | Nota: <span id="grade">0</span>/10 | Actividades hechas: <span id="done">0</span>/108
+<div class="progressbar"><div class="progressfill" id="progressfill"></div></div>
+</div>
+
+<div class="card">
+<h1>SUPER INDEX PHRASAL VERBS · NATALIA</h1>
+<div class="tip">
+👉 Primero mira la escena y la traducción.<br>
+👉 Después intenta hacerlo con menos ayuda.<br>
+👉 Al final responde como en examen real.<br>
+👉 Los errores se guardan abajo para copiarlos al Google Form.
+</div>
+<button class="resetbtn" onclick="resetAll()">🔄 Reiniciar todo</button>
+</div>
+
+<div class="card">
+<h2>Banco visual completo</h2>
+<div class="vocab">
+<div class="word">⏳ <b>way before</b><br>mucho antes</div><div class="word">🌍 <b>throughout</b><br>a lo largo de / durante todo</div><div class="word">📢 <b>get across</b><br>transmitir / hacer entender</div><div class="word">🚀 <b>get ahead</b><br>avanzar / prosperar</div><div class="word">🤝 <b>get along</b><br>llevarse bien</div><div class="word">🏃 <b>get away</b><br>escapar / irse</div><div class="word">🎁 <b>give away</b><br>regalar</div><div class="word">😒 <b>look down on</b><br>menospreciar</div><div class="word">📅 <b>put off</b><br>posponer</div><div class="word">😩 <b>put up with</b><br>soportar</div><div class="word">💼 <b>take over</b><br>hacerse cargo / tomar el control</div><div class="word">↩️ <b>turn back</b><br>dar la vuelta / volver atrás</div><div class="word">❌ <b>turn down</b><br>rechazar</div><div class="word">🔊 <b>turn up</b><br>aparecer / subir el volumen</div><div class="word">🚗 <b>break down</b><br>averiarse / romperse</div><div class="word">🔙 <b>go back</b><br>volver</div><div class="word">👀 <b>come across</b><br>encontrar por casualidad</div><div class="word">🚧 <b>get out of the way</b><br>apartarse / quitarse de en medio</div>
+</div>
+</div>
+
+<div class="card"><div class="phase">FASE 1 · ANDAMIAJE TOTAL</div>
+<div class="exercise" data-phase="FASE 1 · ANDAMIAJE TOTAL"><div class="grid"><div class="eng"><span class="visual">⏳</span> <b>1.</b> Aboriginal people lived there way ______ Europeans arrived.</div><div class="esp" id="esp1">Los aborígenes vivían allí mucho antes de que llegaran los europeos.</div></div><div class="help">💡 mucho antes = way before</div><br><input id="q1" autocomplete="off"><button onclick="check('q1',"before",'f1',"way before = mucho antes")">Comprobar</button><button onclick="speak("Aboriginal people lived there way before Europeans arrived.")">🔊 SPEAK</button><div id="f1" class="feedback"></div></div>
+<div class="exercise" data-phase="FASE 1 · ANDAMIAJE TOTAL"><div class="grid"><div class="eng"><span class="visual">🌍</span> <b>2.</b> English is spoken ______ the world.</div><div class="esp" id="esp2">El inglés se habla en todo el mundo.</div></div><div class="help">💡 a lo largo de / durante todo = throughout</div><br><input id="q2" autocomplete="off"><button onclick="check('q2',"throughout",'f2',"throughout = a lo largo de / en todo")">Comprobar</button><button onclick="speak("English is spoken throughout the world.")">🔊 SPEAK</button><div id="f2" class="feedback"></div></div>
+<div class="exercise" data-phase="FASE 1 · ANDAMIAJE TOTAL"><div class="grid"><div class="eng"><span class="visual">📢</span> <b>3.</b> A good speaker gets the message ______ clearly.</div><div class="esp" id="esp3">Un buen orador transmite el mensaje claramente.</div></div><div class="help">💡 transmitir / hacer entender = get across</div><br><input id="q3" autocomplete="off"><button onclick="check('q3',"across",'f3',"get across = transmitir / hacer entender")">Comprobar</button><button onclick="speak("A good speaker gets the message across clearly.")">🔊 SPEAK</button><div id="f3" class="feedback"></div></div>
+<div class="exercise" data-phase="FASE 1 · ANDAMIAJE TOTAL"><div class="grid"><div class="eng"><span class="visual">🚀</span> <b>4.</b> She works hard because she wants to get ______.</div><div class="esp" id="esp4">Ella trabaja duro porque quiere avanzar/prosperar.</div></div><div class="help">💡 avanzar / prosperar = get ahead</div><br><input id="q4" autocomplete="off"><button onclick="check('q4',"ahead",'f4',"get ahead = avanzar / prosperar")">Comprobar</button><button onclick="speak("She works hard because she wants to get ahead.")">🔊 SPEAK</button><div id="f4" class="feedback"></div></div>
+<div class="exercise" data-phase="FASE 1 · ANDAMIAJE TOTAL"><div class="grid"><div class="eng"><span class="visual">🤝</span> <b>5.</b> My brother and I get ______ very well.</div><div class="esp" id="esp5">Mi hermano y yo nos llevamos muy bien.</div></div><div class="help">💡 llevarse bien = get along</div><br><input id="q5" autocomplete="off"><button onclick="check('q5',"along",'f5',"get along = llevarse bien")">Comprobar</button><button onclick="speak("My brother and I get along very well.")">🔊 SPEAK</button><div id="f5" class="feedback"></div></div>
+<div class="exercise" data-phase="FASE 1 · ANDAMIAJE TOTAL"><div class="grid"><div class="eng"><span class="visual">🏃</span> <b>6.</b> The thief got ______ before the police arrived.</div><div class="esp" id="esp6">El ladrón escapó antes de que llegara la policía.</div></div><div class="help">💡 escapar / irse = get away</div><br><input id="q6" autocomplete="off"><button onclick="check('q6',"away",'f6',"get away = escapar")">Comprobar</button><button onclick="speak("The thief got away before the police arrived.")">🔊 SPEAK</button><div id="f6" class="feedback"></div></div>
+<div class="exercise" data-phase="FASE 1 · ANDAMIAJE TOTAL"><div class="grid"><div class="eng"><span class="visual">🎁</span> <b>7.</b> They gave ______ free food during the festival.</div><div class="esp" id="esp7">Ellos regalaron comida gratis durante el festival.</div></div><div class="help">💡 regalar = give away</div><br><input id="q7" autocomplete="off"><button onclick="check('q7',"away",'f7',"give away = regalar")">Comprobar</button><button onclick="speak("They gave away free food during the festival.")">🔊 SPEAK</button><div id="f7" class="feedback"></div></div>
+<div class="exercise" data-phase="FASE 1 · ANDAMIAJE TOTAL"><div class="grid"><div class="eng"><span class="visual">😒</span> <b>8.</b> Nobody should look down ______ other cultures.</div><div class="esp" id="esp8">Nadie debería menospreciar otras culturas.</div></div><div class="help">💡 menospreciar = look down on</div><br><input id="q8" autocomplete="off"><button onclick="check('q8',"on",'f8',"look down on = menospreciar")">Comprobar</button><button onclick="speak("Nobody should look down on other cultures.")">🔊 SPEAK</button><div id="f8" class="feedback"></div></div>
+<div class="exercise" data-phase="FASE 1 · ANDAMIAJE TOTAL"><div class="grid"><div class="eng"><span class="visual">📅</span> <b>9.</b> They put ______ the meeting because of the rain.</div><div class="esp" id="esp9">Pospusieron la reunión por la lluvia.</div></div><div class="help">💡 posponer = put off</div><br><input id="q9" autocomplete="off"><button onclick="check('q9',"off",'f9',"put off = posponer")">Comprobar</button><button onclick="speak("They put off the meeting because of the rain.")">🔊 SPEAK</button><div id="f9" class="feedback"></div></div>
+<div class="exercise" data-phase="FASE 1 · ANDAMIAJE TOTAL"><div class="grid"><div class="eng"><span class="visual">😩</span> <b>10.</b> I can't put up ______ the noise.</div><div class="esp" id="esp10">No puedo soportar el ruido.</div></div><div class="help">💡 soportar = put up with</div><br><input id="q10" autocomplete="off"><button onclick="check('q10',"with",'f10',"put up with = soportar")">Comprobar</button><button onclick="speak("I can't put up with the noise.")">🔊 SPEAK</button><div id="f10" class="feedback"></div></div>
+<div class="exercise" data-phase="FASE 1 · ANDAMIAJE TOTAL"><div class="grid"><div class="eng"><span class="visual">💼</span> <b>11.</b> A young manager took ______ the company.</div><div class="esp" id="esp11">Una joven gerente se hizo cargo de la empresa.</div></div><div class="help">💡 hacerse cargo / tomar el control = take over</div><br><input id="q11" autocomplete="off"><button onclick="check('q11',"over",'f11',"take over = hacerse cargo")">Comprobar</button><button onclick="speak("A young manager took over the company.")">🔊 SPEAK</button><div id="f11" class="feedback"></div></div>
+<div class="exercise" data-phase="FASE 1 · ANDAMIAJE TOTAL"><div class="grid"><div class="eng"><span class="visual">↩️</span> <b>12.</b> We turned ______ because the road was dangerous.</div><div class="esp" id="esp12">Dimos la vuelta porque la carretera era peligrosa.</div></div><div class="help">💡 dar la vuelta / volver atrás = turn back</div><br><input id="q12" autocomplete="off"><button onclick="check('q12',"back",'f12',"turn back = volver atr\u00e1s")">Comprobar</button><button onclick="speak("We turned back because the road was dangerous.")">🔊 SPEAK</button><div id="f12" class="feedback"></div></div>
+<div class="exercise" data-phase="FASE 1 · ANDAMIAJE TOTAL"><div class="grid"><div class="eng"><span class="visual">❌</span> <b>13.</b> He turned ______ the invitation.</div><div class="esp" id="esp13">Él rechazó la invitación.</div></div><div class="help">💡 rechazar = turn down</div><br><input id="q13" autocomplete="off"><button onclick="check('q13',"down",'f13',"turn down = rechazar")">Comprobar</button><button onclick="speak("He turned down the invitation.")">🔊 SPEAK</button><div id="f13" class="feedback"></div></div>
+<div class="exercise" data-phase="FASE 1 · ANDAMIAJE TOTAL"><div class="grid"><div class="eng"><span class="visual">🔊</span> <b>14.</b> Please turn ______ the music.</div><div class="esp" id="esp14">Por favor, sube la música.</div></div><div class="help">💡 aparecer / subir el volumen = turn up</div><br><input id="q14" autocomplete="off"><button onclick="check('q14',"up",'f14',"turn up = subir el volumen / aparecer")">Comprobar</button><button onclick="speak("Please turn up the music.")">🔊 SPEAK</button><div id="f14" class="feedback"></div></div>
+<div class="exercise" data-phase="FASE 1 · ANDAMIAJE TOTAL"><div class="grid"><div class="eng"><span class="visual">🚗</span> <b>15.</b> My car broke ______ yesterday.</div><div class="esp" id="esp15">Mi coche se averió ayer.</div></div><div class="help">💡 averiarse / romperse = break down</div><br><input id="q15" autocomplete="off"><button onclick="check('q15',"down",'f15',"break down = averiarse")">Comprobar</button><button onclick="speak("My car broke down yesterday.")">🔊 SPEAK</button><div id="f15" class="feedback"></div></div>
+<div class="exercise" data-phase="FASE 1 · ANDAMIAJE TOTAL"><div class="grid"><div class="eng"><span class="visual">🔙</span> <b>16.</b> I want to go ______ to my hometown.</div><div class="esp" id="esp16">Quiero volver a mi ciudad/pueblo.</div></div><div class="help">💡 volver = go back</div><br><input id="q16" autocomplete="off"><button onclick="check('q16',"back",'f16',"go back = volver")">Comprobar</button><button onclick="speak("I want to go back to my hometown.")">🔊 SPEAK</button><div id="f16" class="feedback"></div></div>
+<div class="exercise" data-phase="FASE 1 · ANDAMIAJE TOTAL"><div class="grid"><div class="eng"><span class="visual">👀</span> <b>17.</b> I came ______ an old photo yesterday.</div><div class="esp" id="esp17">Encontré una foto antigua por casualidad ayer.</div></div><div class="help">💡 encontrar por casualidad = come across</div><br><input id="q17" autocomplete="off"><button onclick="check('q17',"across",'f17',"come across = encontrar por casualidad")">Comprobar</button><button onclick="speak("I came across an old photo yesterday.")">🔊 SPEAK</button><div id="f17" class="feedback"></div></div>
+<div class="exercise" data-phase="FASE 1 · ANDAMIAJE TOTAL"><div class="grid"><div class="eng"><span class="visual">🚧</span> <b>18.</b> The cyclist got out of the ______ quickly.</div><div class="esp" id="esp18">El ciclista se apartó rápidamente.</div></div><div class="help">💡 apartarse / quitarse de en medio = get out of the way</div><br><input id="q18" autocomplete="off"><button onclick="check('q18',"way",'f18',"get out of the way = apartarse")">Comprobar</button><button onclick="speak("The cyclist got out of the way quickly.")">🔊 SPEAK</button><div id="f18" class="feedback"></div></div>
+</div>
+<div class="card"><div class="phase">FASE 2 · TRADUCCIÓN OCULTA</div>
+<div class="exercise" data-phase="FASE 2 · TRADUCCIÓN OCULTA"><div class="grid"><div class="eng"><span class="visual">⏳</span> <b>19.</b> Aboriginal people lived there way ______ Europeans arrived.</div><div class="esp hiddenEsp" id="esp19">Los aborígenes vivían allí mucho antes de que llegaran los europeos.</div></div><button onclick="toggleEsp('esp19')">👁 Ver traducción</button><br><input id="q19" autocomplete="off"><button onclick="check('q19',"before",'f19',"way before = mucho antes")">Comprobar</button><button onclick="speak("Aboriginal people lived there way before Europeans arrived.")">🔊 SPEAK</button><div id="f19" class="feedback"></div></div>
+<div class="exercise" data-phase="FASE 2 · TRADUCCIÓN OCULTA"><div class="grid"><div class="eng"><span class="visual">🌍</span> <b>20.</b> English is spoken ______ the world.</div><div class="esp hiddenEsp" id="esp20">El inglés se habla en todo el mundo.</div></div><button onclick="toggleEsp('esp20')">👁 Ver traducción</button><br><input id="q20" autocomplete="off"><button onclick="check('q20',"throughout",'f20',"throughout = a lo largo de / en todo")">Comprobar</button><button onclick="speak("English is spoken throughout the world.")">🔊 SPEAK</button><div id="f20" class="feedback"></div></div>
+<div class="exercise" data-phase="FASE 2 · TRADUCCIÓN OCULTA"><div class="grid"><div class="eng"><span class="visual">📢</span> <b>21.</b> A good speaker gets the message ______ clearly.</div><div class="esp hiddenEsp" id="esp21">Un buen orador transmite el mensaje claramente.</div></div><button onclick="toggleEsp('esp21')">👁 Ver traducción</button><br><input id="q21" autocomplete="off"><button onclick="check('q21',"across",'f21',"get across = transmitir / hacer entender")">Comprobar</button><button onclick="speak("A good speaker gets the message across clearly.")">🔊 SPEAK</button><div id="f21" class="feedback"></div></div>
+<div class="exercise" data-phase="FASE 2 · TRADUCCIÓN OCULTA"><div class="grid"><div class="eng"><span class="visual">🚀</span> <b>22.</b> She works hard because she wants to get ______.</div><div class="esp hiddenEsp" id="esp22">Ella trabaja duro porque quiere avanzar/prosperar.</div></div><button onclick="toggleEsp('esp22')">👁 Ver traducción</button><br><input id="q22" autocomplete="off"><button onclick="check('q22',"ahead",'f22',"get ahead = avanzar / prosperar")">Comprobar</button><button onclick="speak("She works hard because she wants to get ahead.")">🔊 SPEAK</button><div id="f22" class="feedback"></div></div>
+<div class="exercise" data-phase="FASE 2 · TRADUCCIÓN OCULTA"><div class="grid"><div class="eng"><span class="visual">🤝</span> <b>23.</b> My brother and I get ______ very well.</div><div class="esp hiddenEsp" id="esp23">Mi hermano y yo nos llevamos muy bien.</div></div><button onclick="toggleEsp('esp23')">👁 Ver traducción</button><br><input id="q23" autocomplete="off"><button onclick="check('q23',"along",'f23',"get along = llevarse bien")">Comprobar</button><button onclick="speak("My brother and I get along very well.")">🔊 SPEAK</button><div id="f23" class="feedback"></div></div>
+<div class="exercise" data-phase="FASE 2 · TRADUCCIÓN OCULTA"><div class="grid"><div class="eng"><span class="visual">🏃</span> <b>24.</b> The thief got ______ before the police arrived.</div><div class="esp hiddenEsp" id="esp24">El ladrón escapó antes de que llegara la policía.</div></div><button onclick="toggleEsp('esp24')">👁 Ver traducción</button><br><input id="q24" autocomplete="off"><button onclick="check('q24',"away",'f24',"get away = escapar")">Comprobar</button><button onclick="speak("The thief got away before the police arrived.")">🔊 SPEAK</button><div id="f24" class="feedback"></div></div>
+<div class="exercise" data-phase="FASE 2 · TRADUCCIÓN OCULTA"><div class="grid"><div class="eng"><span class="visual">🎁</span> <b>25.</b> They gave ______ free food during the festival.</div><div class="esp hiddenEsp" id="esp25">Ellos regalaron comida gratis durante el festival.</div></div><button onclick="toggleEsp('esp25')">👁 Ver traducción</button><br><input id="q25" autocomplete="off"><button onclick="check('q25',"away",'f25',"give away = regalar")">Comprobar</button><button onclick="speak("They gave away free food during the festival.")">🔊 SPEAK</button><div id="f25" class="feedback"></div></div>
+<div class="exercise" data-phase="FASE 2 · TRADUCCIÓN OCULTA"><div class="grid"><div class="eng"><span class="visual">😒</span> <b>26.</b> Nobody should look down ______ other cultures.</div><div class="esp hiddenEsp" id="esp26">Nadie debería menospreciar otras culturas.</div></div><button onclick="toggleEsp('esp26')">👁 Ver traducción</button><br><input id="q26" autocomplete="off"><button onclick="check('q26',"on",'f26',"look down on = menospreciar")">Comprobar</button><button onclick="speak("Nobody should look down on other cultures.")">🔊 SPEAK</button><div id="f26" class="feedback"></div></div>
+<div class="exercise" data-phase="FASE 2 · TRADUCCIÓN OCULTA"><div class="grid"><div class="eng"><span class="visual">📅</span> <b>27.</b> They put ______ the meeting because of the rain.</div><div class="esp hiddenEsp" id="esp27">Pospusieron la reunión por la lluvia.</div></div><button onclick="toggleEsp('esp27')">👁 Ver traducción</button><br><input id="q27" autocomplete="off"><button onclick="check('q27',"off",'f27',"put off = posponer")">Comprobar</button><button onclick="speak("They put off the meeting because of the rain.")">🔊 SPEAK</button><div id="f27" class="feedback"></div></div>
+<div class="exercise" data-phase="FASE 2 · TRADUCCIÓN OCULTA"><div class="grid"><div class="eng"><span class="visual">😩</span> <b>28.</b> I can't put up ______ the noise.</div><div class="esp hiddenEsp" id="esp28">No puedo soportar el ruido.</div></div><button onclick="toggleEsp('esp28')">👁 Ver traducción</button><br><input id="q28" autocomplete="off"><button onclick="check('q28',"with",'f28',"put up with = soportar")">Comprobar</button><button onclick="speak("I can't put up with the noise.")">🔊 SPEAK</button><div id="f28" class="feedback"></div></div>
+<div class="exercise" data-phase="FASE 2 · TRADUCCIÓN OCULTA"><div class="grid"><div class="eng"><span class="visual">💼</span> <b>29.</b> A young manager took ______ the company.</div><div class="esp hiddenEsp" id="esp29">Una joven gerente se hizo cargo de la empresa.</div></div><button onclick="toggleEsp('esp29')">👁 Ver traducción</button><br><input id="q29" autocomplete="off"><button onclick="check('q29',"over",'f29',"take over = hacerse cargo")">Comprobar</button><button onclick="speak("A young manager took over the company.")">🔊 SPEAK</button><div id="f29" class="feedback"></div></div>
+<div class="exercise" data-phase="FASE 2 · TRADUCCIÓN OCULTA"><div class="grid"><div class="eng"><span class="visual">↩️</span> <b>30.</b> We turned ______ because the road was dangerous.</div><div class="esp hiddenEsp" id="esp30">Dimos la vuelta porque la carretera era peligrosa.</div></div><button onclick="toggleEsp('esp30')">👁 Ver traducción</button><br><input id="q30" autocomplete="off"><button onclick="check('q30',"back",'f30',"turn back = volver atr\u00e1s")">Comprobar</button><button onclick="speak("We turned back because the road was dangerous.")">🔊 SPEAK</button><div id="f30" class="feedback"></div></div>
+<div class="exercise" data-phase="FASE 2 · TRADUCCIÓN OCULTA"><div class="grid"><div class="eng"><span class="visual">❌</span> <b>31.</b> He turned ______ the invitation.</div><div class="esp hiddenEsp" id="esp31">Él rechazó la invitación.</div></div><button onclick="toggleEsp('esp31')">👁 Ver traducción</button><br><input id="q31" autocomplete="off"><button onclick="check('q31',"down",'f31',"turn down = rechazar")">Comprobar</button><button onclick="speak("He turned down the invitation.")">🔊 SPEAK</button><div id="f31" class="feedback"></div></div>
+<div class="exercise" data-phase="FASE 2 · TRADUCCIÓN OCULTA"><div class="grid"><div class="eng"><span class="visual">🔊</span> <b>32.</b> Please turn ______ the music.</div><div class="esp hiddenEsp" id="esp32">Por favor, sube la música.</div></div><button onclick="toggleEsp('esp32')">👁 Ver traducción</button><br><input id="q32" autocomplete="off"><button onclick="check('q32',"up",'f32',"turn up = subir el volumen / aparecer")">Comprobar</button><button onclick="speak("Please turn up the music.")">🔊 SPEAK</button><div id="f32" class="feedback"></div></div>
+<div class="exercise" data-phase="FASE 2 · TRADUCCIÓN OCULTA"><div class="grid"><div class="eng"><span class="visual">🚗</span> <b>33.</b> My car broke ______ yesterday.</div><div class="esp hiddenEsp" id="esp33">Mi coche se averió ayer.</div></div><button onclick="toggleEsp('esp33')">👁 Ver traducción</button><br><input id="q33" autocomplete="off"><button onclick="check('q33',"down",'f33',"break down = averiarse")">Comprobar</button><button onclick="speak("My car broke down yesterday.")">🔊 SPEAK</button><div id="f33" class="feedback"></div></div>
+<div class="exercise" data-phase="FASE 2 · TRADUCCIÓN OCULTA"><div class="grid"><div class="eng"><span class="visual">🔙</span> <b>34.</b> I want to go ______ to my hometown.</div><div class="esp hiddenEsp" id="esp34">Quiero volver a mi ciudad/pueblo.</div></div><button onclick="toggleEsp('esp34')">👁 Ver traducción</button><br><input id="q34" autocomplete="off"><button onclick="check('q34',"back",'f34',"go back = volver")">Comprobar</button><button onclick="speak("I want to go back to my hometown.")">🔊 SPEAK</button><div id="f34" class="feedback"></div></div>
+<div class="exercise" data-phase="FASE 2 · TRADUCCIÓN OCULTA"><div class="grid"><div class="eng"><span class="visual">👀</span> <b>35.</b> I came ______ an old photo yesterday.</div><div class="esp hiddenEsp" id="esp35">Encontré una foto antigua por casualidad ayer.</div></div><button onclick="toggleEsp('esp35')">👁 Ver traducción</button><br><input id="q35" autocomplete="off"><button onclick="check('q35',"across",'f35',"come across = encontrar por casualidad")">Comprobar</button><button onclick="speak("I came across an old photo yesterday.")">🔊 SPEAK</button><div id="f35" class="feedback"></div></div>
+<div class="exercise" data-phase="FASE 2 · TRADUCCIÓN OCULTA"><div class="grid"><div class="eng"><span class="visual">🚧</span> <b>36.</b> The cyclist got out of the ______ quickly.</div><div class="esp hiddenEsp" id="esp36">El ciclista se apartó rápidamente.</div></div><button onclick="toggleEsp('esp36')">👁 Ver traducción</button><br><input id="q36" autocomplete="off"><button onclick="check('q36',"way",'f36',"get out of the way = apartarse")">Comprobar</button><button onclick="speak("The cyclist got out of the way quickly.")">🔊 SPEAK</button><div id="f36" class="feedback"></div></div>
+</div>
+<div class="card"><div class="phase">FASE 3 · OPCIÓN MÚLTIPLE</div>
+<div class="exercise" data-phase="FASE 3 · OPCIÓN MÚLTIPLE"><div class="eng"><span class="visual">⏳</span> <b>37.</b> Aboriginal people lived there way ______ Europeans arrived.</div><br><select id="q37"><option value="">Elige</option><option>before</option>
+<option>ahead</option>
+<option>on</option></select><button onclick="check('q37',"before",'f37',"way before = mucho antes")">Comprobar</button><button onclick="speak("Aboriginal people lived there way before Europeans arrived.")">🔊 SPEAK</button><div id="f37" class="feedback"></div></div>
+<div class="exercise" data-phase="FASE 3 · OPCIÓN MÚLTIPLE"><div class="eng"><span class="visual">🌍</span> <b>38.</b> English is spoken ______ the world.</div><br><select id="q38"><option value="">Elige</option><option>throughout</option>
+<option>along</option>
+<option>off</option></select><button onclick="check('q38',"throughout",'f38',"throughout = a lo largo de / en todo")">Comprobar</button><button onclick="speak("English is spoken throughout the world.")">🔊 SPEAK</button><div id="f38" class="feedback"></div></div>
+<div class="exercise" data-phase="FASE 3 · OPCIÓN MÚLTIPLE"><div class="eng"><span class="visual">📢</span> <b>39.</b> A good speaker gets the message ______ clearly.</div><br><select id="q39"><option value="">Elige</option><option>across</option>
+<option>away</option>
+<option>with</option></select><button onclick="check('q39',"across",'f39',"get across = transmitir / hacer entender")">Comprobar</button><button onclick="speak("A good speaker gets the message across clearly.")">🔊 SPEAK</button><div id="f39" class="feedback"></div></div>
+<div class="exercise" data-phase="FASE 3 · OPCIÓN MÚLTIPLE"><div class="eng"><span class="visual">🚀</span> <b>40.</b> She works hard because she wants to get ______.</div><br><select id="q40"><option value="">Elige</option><option>ahead</option>
+<option>on</option>
+<option>over</option></select><button onclick="check('q40',"ahead",'f40',"get ahead = avanzar / prosperar")">Comprobar</button><button onclick="speak("She works hard because she wants to get ahead.")">🔊 SPEAK</button><div id="f40" class="feedback"></div></div>
+<div class="exercise" data-phase="FASE 3 · OPCIÓN MÚLTIPLE"><div class="eng"><span class="visual">🤝</span> <b>41.</b> My brother and I get ______ very well.</div><br><select id="q41"><option value="">Elige</option><option>along</option>
+<option>off</option>
+<option>back</option></select><button onclick="check('q41',"along",'f41',"get along = llevarse bien")">Comprobar</button><button onclick="speak("My brother and I get along very well.")">🔊 SPEAK</button><div id="f41" class="feedback"></div></div>
+<div class="exercise" data-phase="FASE 3 · OPCIÓN MÚLTIPLE"><div class="eng"><span class="visual">🏃</span> <b>42.</b> The thief got ______ before the police arrived.</div><br><select id="q42"><option value="">Elige</option><option>away</option>
+<option>with</option>
+<option>down</option></select><button onclick="check('q42',"away",'f42',"get away = escapar")">Comprobar</button><button onclick="speak("The thief got away before the police arrived.")">🔊 SPEAK</button><div id="f42" class="feedback"></div></div>
+<div class="exercise" data-phase="FASE 3 · OPCIÓN MÚLTIPLE"><div class="eng"><span class="visual">🎁</span> <b>43.</b> They gave ______ free food during the festival.</div><br><select id="q43"><option value="">Elige</option><option>away</option>
+<option>over</option>
+<option>up</option></select><button onclick="check('q43',"away",'f43',"give away = regalar")">Comprobar</button><button onclick="speak("They gave away free food during the festival.")">🔊 SPEAK</button><div id="f43" class="feedback"></div></div>
+<div class="exercise" data-phase="FASE 3 · OPCIÓN MÚLTIPLE"><div class="eng"><span class="visual">😒</span> <b>44.</b> Nobody should look down ______ other cultures.</div><br><select id="q44"><option value="">Elige</option><option>on</option>
+<option>back</option>
+<option>way</option></select><button onclick="check('q44',"on",'f44',"look down on = menospreciar")">Comprobar</button><button onclick="speak("Nobody should look down on other cultures.")">🔊 SPEAK</button><div id="f44" class="feedback"></div></div>
+<div class="exercise" data-phase="FASE 3 · OPCIÓN MÚLTIPLE"><div class="eng"><span class="visual">📅</span> <b>45.</b> They put ______ the meeting because of the rain.</div><br><select id="q45"><option value="">Elige</option><option>off</option>
+<option>down</option>
+<option>before</option></select><button onclick="check('q45',"off",'f45',"put off = posponer")">Comprobar</button><button onclick="speak("They put off the meeting because of the rain.")">🔊 SPEAK</button><div id="f45" class="feedback"></div></div>
+<div class="exercise" data-phase="FASE 3 · OPCIÓN MÚLTIPLE"><div class="eng"><span class="visual">😩</span> <b>46.</b> I can't put up ______ the noise.</div><br><select id="q46"><option value="">Elige</option><option>with</option>
+<option>up</option>
+<option>throughout</option></select><button onclick="check('q46',"with",'f46',"put up with = soportar")">Comprobar</button><button onclick="speak("I can't put up with the noise.")">🔊 SPEAK</button><div id="f46" class="feedback"></div></div>
+<div class="exercise" data-phase="FASE 3 · OPCIÓN MÚLTIPLE"><div class="eng"><span class="visual">💼</span> <b>47.</b> A young manager took ______ the company.</div><br><select id="q47"><option value="">Elige</option><option>over</option>
+<option>way</option>
+<option>across</option></select><button onclick="check('q47',"over",'f47',"take over = hacerse cargo")">Comprobar</button><button onclick="speak("A young manager took over the company.")">🔊 SPEAK</button><div id="f47" class="feedback"></div></div>
+<div class="exercise" data-phase="FASE 3 · OPCIÓN MÚLTIPLE"><div class="eng"><span class="visual">↩️</span> <b>48.</b> We turned ______ because the road was dangerous.</div><br><select id="q48"><option value="">Elige</option><option>back</option>
+<option>before</option>
+<option>ahead</option></select><button onclick="check('q48',"back",'f48',"turn back = volver atr\u00e1s")">Comprobar</button><button onclick="speak("We turned back because the road was dangerous.")">🔊 SPEAK</button><div id="f48" class="feedback"></div></div>
+<div class="exercise" data-phase="FASE 3 · OPCIÓN MÚLTIPLE"><div class="eng"><span class="visual">❌</span> <b>49.</b> He turned ______ the invitation.</div><br><select id="q49"><option value="">Elige</option><option>down</option>
+<option>throughout</option>
+<option>along</option></select><button onclick="check('q49',"down",'f49',"turn down = rechazar")">Comprobar</button><button onclick="speak("He turned down the invitation.")">🔊 SPEAK</button><div id="f49" class="feedback"></div></div>
+<div class="exercise" data-phase="FASE 3 · OPCIÓN MÚLTIPLE"><div class="eng"><span class="visual">🔊</span> <b>50.</b> Please turn ______ the music.</div><br><select id="q50"><option value="">Elige</option><option>up</option>
+<option>across</option>
+<option>away</option></select><button onclick="check('q50',"up",'f50',"turn up = subir el volumen / aparecer")">Comprobar</button><button onclick="speak("Please turn up the music.")">🔊 SPEAK</button><div id="f50" class="feedback"></div></div>
+<div class="exercise" data-phase="FASE 3 · OPCIÓN MÚLTIPLE"><div class="eng"><span class="visual">🚗</span> <b>51.</b> My car broke ______ yesterday.</div><br><select id="q51"><option value="">Elige</option><option>down</option>
+<option>ahead</option>
+<option>on</option></select><button onclick="check('q51',"down",'f51',"break down = averiarse")">Comprobar</button><button onclick="speak("My car broke down yesterday.")">🔊 SPEAK</button><div id="f51" class="feedback"></div></div>
+<div class="exercise" data-phase="FASE 3 · OPCIÓN MÚLTIPLE"><div class="eng"><span class="visual">🔙</span> <b>52.</b> I want to go ______ to my hometown.</div><br><select id="q52"><option value="">Elige</option><option>back</option>
+<option>along</option>
+<option>off</option></select><button onclick="check('q52',"back",'f52',"go back = volver")">Comprobar</button><button onclick="speak("I want to go back to my hometown.")">🔊 SPEAK</button><div id="f52" class="feedback"></div></div>
+<div class="exercise" data-phase="FASE 3 · OPCIÓN MÚLTIPLE"><div class="eng"><span class="visual">👀</span> <b>53.</b> I came ______ an old photo yesterday.</div><br><select id="q53"><option value="">Elige</option><option>across</option>
+<option>away</option>
+<option>with</option></select><button onclick="check('q53',"across",'f53',"come across = encontrar por casualidad")">Comprobar</button><button onclick="speak("I came across an old photo yesterday.")">🔊 SPEAK</button><div id="f53" class="feedback"></div></div>
+<div class="exercise" data-phase="FASE 3 · OPCIÓN MÚLTIPLE"><div class="eng"><span class="visual">🚧</span> <b>54.</b> The cyclist got out of the ______ quickly.</div><br><select id="q54"><option value="">Elige</option><option>way</option>
+<option>on</option>
+<option>over</option></select><button onclick="check('q54',"way",'f54',"get out of the way = apartarse")">Comprobar</button><button onclick="speak("The cyclist got out of the way quickly.")">🔊 SPEAK</button><div id="f54" class="feedback"></div></div>
+</div>
+<div class="card"><div class="phase">FASE 4 · CONVERSACIONES TIPO EXAMEN</div>
+<div class="exercise" data-phase="FASE 4 · CONVERSACIONES TIPO EXAMEN"><div class="grid"><div class="eng"><span class="visual">💬</span> <b>55.</b> A: Why are you late?<br>B: My car broke ______ on the motorway.</div><div class="esp" id="esp55">A: ¿Por qué llegas tarde?<br>B: Mi coche se averió en la autopista.</div></div><br><input id="q55" autocomplete="off"><button onclick="check('q55',"down",'f55',"break down = averiarse")">Comprobar</button><button onclick="speak("A: Why are you late? B: My car broke ______ on the motorway.")">🔊 SPEAK</button><div id="f55" class="feedback"></div></div>
+<div class="exercise" data-phase="FASE 4 · CONVERSACIONES TIPO EXAMEN"><div class="grid"><div class="eng"><span class="visual">💬</span> <b>56.</b> A: Did you accept the invitation?<br>B: No, I turned it ______.</div><div class="esp" id="esp56">A: ¿Aceptaste la invitación?<br>B: No, la rechacé.</div></div><br><input id="q56" autocomplete="off"><button onclick="check('q56',"down",'f56',"turn down = rechazar")">Comprobar</button><button onclick="speak("A: Did you accept the invitation? B: No, I turned it ______.")">🔊 SPEAK</button><div id="f56" class="feedback"></div></div>
+<div class="exercise" data-phase="FASE 4 · CONVERSACIONES TIPO EXAMEN"><div class="grid"><div class="eng"><span class="visual">💬</span> <b>57.</b> A: Do you and Sara get along?<br>B: Yes, we get ______ really well.</div><div class="esp" id="esp57">A: ¿Sara y tú os lleváis bien?<br>B: Sí, nos llevamos muy bien.</div></div><br><input id="q57" autocomplete="off"><button onclick="check('q57',"along",'f57',"get along = llevarse bien")">Comprobar</button><button onclick="speak("A: Do you and Sara get along? B: Yes, we get ______ really well.")">🔊 SPEAK</button><div id="f57" class="feedback"></div></div>
+<div class="exercise" data-phase="FASE 4 · CONVERSACIONES TIPO EXAMEN"><div class="grid"><div class="eng"><span class="visual">💬</span> <b>58.</b> A: Why was the event cancelled?<br>B: It was put ______ because of the rain.</div><div class="esp" id="esp58">A: ¿Por qué se canceló el evento?<br>B: Fue pospuesto por la lluvia.</div></div><br><input id="q58" autocomplete="off"><button onclick="check('q58',"off",'f58',"put off = posponer")">Comprobar</button><button onclick="speak("A: Why was the event cancelled? B: It was put ______ because of the rain.")">🔊 SPEAK</button><div id="f58" class="feedback"></div></div>
+<div class="exercise" data-phase="FASE 4 · CONVERSACIONES TIPO EXAMEN"><div class="grid"><div class="eng"><span class="visual">💬</span> <b>59.</b> A: Can you hear the video?<br>B: No, please turn it ______.</div><div class="esp" id="esp59">A: ¿Puedes escuchar el vídeo?<br>B: No, por favor, sube el volumen.</div></div><br><input id="q59" autocomplete="off"><button onclick="check('q59',"up",'f59',"turn up = subir volumen")">Comprobar</button><button onclick="speak("A: Can you hear the video? B: No, please turn it ______.")">🔊 SPEAK</button><div id="f59" class="feedback"></div></div>
+<div class="exercise" data-phase="FASE 4 · CONVERSACIONES TIPO EXAMEN"><div class="grid"><div class="eng"><span class="visual">💬</span> <b>60.</b> A: What did the shop do?<br>B: It gave ______ free samples.</div><div class="esp" id="esp60">A: ¿Qué hizo la tienda?<br>B: Regaló muestras gratis.</div></div><br><input id="q60" autocomplete="off"><button onclick="check('q60',"away",'f60',"give away = regalar")">Comprobar</button><button onclick="speak("A: What did the shop do? B: It gave ______ free samples.")">🔊 SPEAK</button><div id="f60" class="feedback"></div></div>
+<div class="exercise" data-phase="FASE 4 · CONVERSACIONES TIPO EXAMEN"><div class="grid"><div class="eng"><span class="visual">💬</span> <b>61.</b> A: Why did you leave?<br>B: I couldn't put up ______ the noise.</div><div class="esp" id="esp61">A: ¿Por qué te fuiste?<br>B: No podía soportar el ruido.</div></div><br><input id="q61" autocomplete="off"><button onclick="check('q61',"with",'f61',"put up with = soportar")">Comprobar</button><button onclick="speak("A: Why did you leave? B: I couldn't put up ______ the noise.")">🔊 SPEAK</button><div id="f61" class="feedback"></div></div>
+<div class="exercise" data-phase="FASE 4 · CONVERSACIONES TIPO EXAMEN"><div class="grid"><div class="eng"><span class="visual">💬</span> <b>62.</b> A: Who manages the company now?<br>B: Laura took ______ last month.</div><div class="esp" id="esp62">A: ¿Quién dirige la empresa ahora?<br>B: Laura se hizo cargo el mes pasado.</div></div><br><input id="q62" autocomplete="off"><button onclick="check('q62',"over",'f62',"take over = hacerse cargo")">Comprobar</button><button onclick="speak("A: Who manages the company now? B: Laura took ______ last month.")">🔊 SPEAK</button><div id="f62" class="feedback"></div></div>
+<div class="exercise" data-phase="FASE 4 · CONVERSACIONES TIPO EXAMEN"><div class="grid"><div class="eng"><span class="visual">💬</span> <b>63.</b> A: Why did you return home?<br>B: We turned ______ because of the storm.</div><div class="esp" id="esp63">A: ¿Por qué volvisteis a casa?<br>B: Dimos la vuelta por la tormenta.</div></div><br><input id="q63" autocomplete="off"><button onclick="check('q63',"back",'f63',"turn back = volver atr\u00e1s")">Comprobar</button><button onclick="speak("A: Why did you return home? B: We turned ______ because of the storm.")">🔊 SPEAK</button><div id="f63" class="feedback"></div></div>
+<div class="exercise" data-phase="FASE 4 · CONVERSACIONES TIPO EXAMEN"><div class="grid"><div class="eng"><span class="visual">💬</span> <b>64.</b> A: Where did you find that photo?<br>B: I came ______ it in an old box.</div><div class="esp" id="esp64">A: ¿Dónde encontraste esa foto?<br>B: La encontré por casualidad en una caja antigua.</div></div><br><input id="q64" autocomplete="off"><button onclick="check('q64',"across",'f64',"come across = encontrar casualmente")">Comprobar</button><button onclick="speak("A: Where did you find that photo? B: I came ______ it in an old box.")">🔊 SPEAK</button><div id="f64" class="feedback"></div></div>
+<div class="exercise" data-phase="FASE 4 · CONVERSACIONES TIPO EXAMEN"><div class="grid"><div class="eng"><span class="visual">💬</span> <b>65.</b> A: When did people live there?<br>B: Way ______ Europeans arrived.</div><div class="esp" id="esp65">A: ¿Cuándo vivía la gente allí?<br>B: Mucho antes de que llegaran los europeos.</div></div><br><input id="q65" autocomplete="off"><button onclick="check('q65',"before",'f65',"way before = mucho antes")">Comprobar</button><button onclick="speak("A: When did people live there? B: Way ______ Europeans arrived.")">🔊 SPEAK</button><div id="f65" class="feedback"></div></div>
+<div class="exercise" data-phase="FASE 4 · CONVERSACIONES TIPO EXAMEN"><div class="grid"><div class="eng"><span class="visual">💬</span> <b>66.</b> A: Is English common?<br>B: Yes, it is spoken ______ the world.</div><div class="esp" id="esp66">A: ¿Es común el inglés?<br>B: Sí, se habla en todo el mundo.</div></div><br><input id="q66" autocomplete="off"><button onclick="check('q66',"throughout",'f66',"throughout = en todo / a lo largo de")">Comprobar</button><button onclick="speak("A: Is English common? B: Yes, it is spoken ______ the world.")">🔊 SPEAK</button><div id="f66" class="feedback"></div></div>
+<div class="exercise" data-phase="FASE 4 · CONVERSACIONES TIPO EXAMEN"><div class="grid"><div class="eng"><span class="visual">💬</span> <b>67.</b> A: What is the aim of this poster?<br>B: To get the message ______.</div><div class="esp" id="esp67">A: ¿Cuál es el objetivo de este cartel?<br>B: Transmitir el mensaje.</div></div><br><input id="q67" autocomplete="off"><button onclick="check('q67',"across",'f67',"get across = transmitir")">Comprobar</button><button onclick="speak("A: What is the aim of this poster? B: To get the message ______.")">🔊 SPEAK</button><div id="f67" class="feedback"></div></div>
+<div class="exercise" data-phase="FASE 4 · CONVERSACIONES TIPO EXAMEN"><div class="grid"><div class="eng"><span class="visual">💬</span> <b>68.</b> A: Why does she study so much?<br>B: She wants to get ______.</div><div class="esp" id="esp68">A: ¿Por qué estudia tanto?<br>B: Quiere avanzar/prosperar.</div></div><br><input id="q68" autocomplete="off"><button onclick="check('q68',"ahead",'f68',"get ahead = avanzar/prosperar")">Comprobar</button><button onclick="speak("A: Why does she study so much? B: She wants to get ______.")">🔊 SPEAK</button><div id="f68" class="feedback"></div></div>
+<div class="exercise" data-phase="FASE 4 · CONVERSACIONES TIPO EXAMEN"><div class="grid"><div class="eng"><span class="visual">💬</span> <b>69.</b> A: What should the cyclist do?<br>B: He should get out of the ______.</div><div class="esp" id="esp69">A: ¿Qué debería hacer el ciclista?<br>B: Debería apartarse.</div></div><br><input id="q69" autocomplete="off"><button onclick="check('q69',"way",'f69',"get out of the way = apartarse")">Comprobar</button><button onclick="speak("A: What should the cyclist do? B: He should get out of the ______.")">🔊 SPEAK</button><div id="f69" class="feedback"></div></div>
+<div class="exercise" data-phase="FASE 4 · CONVERSACIONES TIPO EXAMEN"><div class="grid"><div class="eng"><span class="visual">💬</span> <b>70.</b> A: Do you want to visit again?<br>B: Yes, I want to go ______ one day.</div><div class="esp" id="esp70">A: ¿Quieres visitarlo otra vez?<br>B: Sí, quiero volver algún día.</div></div><br><input id="q70" autocomplete="off"><button onclick="check('q70',"back",'f70',"go back = volver")">Comprobar</button><button onclick="speak("A: Do you want to visit again? B: Yes, I want to go ______ one day.")">🔊 SPEAK</button><div id="f70" class="feedback"></div></div>
+<div class="exercise" data-phase="FASE 4 · CONVERSACIONES TIPO EXAMEN"><div class="grid"><div class="eng"><span class="visual">💬</span> <b>71.</b> A: Did the thief escape?<br>B: Yes, he got ______.</div><div class="esp" id="esp71">A: ¿Escapó el ladrón?<br>B: Sí, escapó.</div></div><br><input id="q71" autocomplete="off"><button onclick="check('q71',"away",'f71',"get away = escapar")">Comprobar</button><button onclick="speak("A: Did the thief escape? B: Yes, he got ______.")">🔊 SPEAK</button><div id="f71" class="feedback"></div></div>
+<div class="exercise" data-phase="FASE 4 · CONVERSACIONES TIPO EXAMEN"><div class="grid"><div class="eng"><span class="visual">💬</span> <b>72.</b> A: Do they respect other people?<br>B: Yes, they never look down ______ anyone.</div><div class="esp" id="esp72">A: ¿Respetan a los demás?<br>B: Sí, nunca menosprecian a nadie.</div></div><br><input id="q72" autocomplete="off"><button onclick="check('q72',"on",'f72',"look down on = menospreciar")">Comprobar</button><button onclick="speak("A: Do they respect other people? B: Yes, they never look down ______ anyone.")">🔊 SPEAK</button><div id="f72" class="feedback"></div></div>
+</div>
+<div class="card"><div class="phase">FASE 5 · DETECTIVE DE SIGNIFICADOS</div>
+<div class="exercise" data-phase="FASE 5 · DETECTIVE DE SIGNIFICADOS"><div class="eng"><span class="visual">🕵️</span> <b>73.</b> ¿Qué expresión significa: <b>mucho antes</b>?</div><br><select id="q73"><option value="">Elige</option><option>way before</option>
+<option>throughout</option>
+<option>get away</option></select><button onclick="check('q73',"way before",'f73',"way before = mucho antes")">Comprobar</button><button onclick="speak("Aboriginal people lived there way before Europeans arrived.")">🔊 SPEAK</button><div id="f73" class="feedback"></div></div>
+<div class="exercise" data-phase="FASE 5 · DETECTIVE DE SIGNIFICADOS"><div class="eng"><span class="visual">🕵️</span> <b>74.</b> ¿Qué expresión significa: <b>a lo largo de / durante todo</b>?</div><br><select id="q74"><option value="">Elige</option><option>throughout</option>
+<option>throughout</option>
+<option>give away</option></select><button onclick="check('q74',"throughout",'f74',"throughout = a lo largo de / en todo")">Comprobar</button><button onclick="speak("English is spoken throughout the world.")">🔊 SPEAK</button><div id="f74" class="feedback"></div></div>
+<div class="exercise" data-phase="FASE 5 · DETECTIVE DE SIGNIFICADOS"><div class="eng"><span class="visual">🕵️</span> <b>75.</b> ¿Qué expresión significa: <b>transmitir / hacer entender</b>?</div><br><select id="q75"><option value="">Elige</option><option>get across</option>
+<option>throughout</option>
+<option>look down on</option></select><button onclick="check('q75',"get across",'f75',"get across = transmitir / hacer entender")">Comprobar</button><button onclick="speak("A good speaker gets the message across clearly.")">🔊 SPEAK</button><div id="f75" class="feedback"></div></div>
+<div class="exercise" data-phase="FASE 5 · DETECTIVE DE SIGNIFICADOS"><div class="eng"><span class="visual">🕵️</span> <b>76.</b> ¿Qué expresión significa: <b>avanzar / prosperar</b>?</div><br><select id="q76"><option value="">Elige</option><option>get ahead</option>
+<option>throughout</option>
+<option>put off</option></select><button onclick="check('q76',"get ahead",'f76',"get ahead = avanzar / prosperar")">Comprobar</button><button onclick="speak("She works hard because she wants to get ahead.")">🔊 SPEAK</button><div id="f76" class="feedback"></div></div>
+<div class="exercise" data-phase="FASE 5 · DETECTIVE DE SIGNIFICADOS"><div class="eng"><span class="visual">🕵️</span> <b>77.</b> ¿Qué expresión significa: <b>llevarse bien</b>?</div><br><select id="q77"><option value="">Elige</option><option>get along</option>
+<option>throughout</option>
+<option>put up with</option></select><button onclick="check('q77',"get along",'f77',"get along = llevarse bien")">Comprobar</button><button onclick="speak("My brother and I get along very well.")">🔊 SPEAK</button><div id="f77" class="feedback"></div></div>
+<div class="exercise" data-phase="FASE 5 · DETECTIVE DE SIGNIFICADOS"><div class="eng"><span class="visual">🕵️</span> <b>78.</b> ¿Qué expresión significa: <b>escapar / irse</b>?</div><br><select id="q78"><option value="">Elige</option><option>get away</option>
+<option>throughout</option>
+<option>take over</option></select><button onclick="check('q78',"get away",'f78',"get away = escapar")">Comprobar</button><button onclick="speak("The thief got away before the police arrived.")">🔊 SPEAK</button><div id="f78" class="feedback"></div></div>
+<div class="exercise" data-phase="FASE 5 · DETECTIVE DE SIGNIFICADOS"><div class="eng"><span class="visual">🕵️</span> <b>79.</b> ¿Qué expresión significa: <b>regalar</b>?</div><br><select id="q79"><option value="">Elige</option><option>give away</option>
+<option>throughout</option>
+<option>turn back</option></select><button onclick="check('q79',"give away",'f79',"give away = regalar")">Comprobar</button><button onclick="speak("They gave away free food during the festival.")">🔊 SPEAK</button><div id="f79" class="feedback"></div></div>
+<div class="exercise" data-phase="FASE 5 · DETECTIVE DE SIGNIFICADOS"><div class="eng"><span class="visual">🕵️</span> <b>80.</b> ¿Qué expresión significa: <b>menospreciar</b>?</div><br><select id="q80"><option value="">Elige</option><option>look down on</option>
+<option>throughout</option>
+<option>turn down</option></select><button onclick="check('q80',"look down on",'f80',"look down on = menospreciar")">Comprobar</button><button onclick="speak("Nobody should look down on other cultures.")">🔊 SPEAK</button><div id="f80" class="feedback"></div></div>
+<div class="exercise" data-phase="FASE 5 · DETECTIVE DE SIGNIFICADOS"><div class="eng"><span class="visual">🕵️</span> <b>81.</b> ¿Qué expresión significa: <b>posponer</b>?</div><br><select id="q81"><option value="">Elige</option><option>put off</option>
+<option>throughout</option>
+<option>turn up</option></select><button onclick="check('q81',"put off",'f81',"put off = posponer")">Comprobar</button><button onclick="speak("They put off the meeting because of the rain.")">🔊 SPEAK</button><div id="f81" class="feedback"></div></div>
+<div class="exercise" data-phase="FASE 5 · DETECTIVE DE SIGNIFICADOS"><div class="eng"><span class="visual">🕵️</span> <b>82.</b> ¿Qué expresión significa: <b>soportar</b>?</div><br><select id="q82"><option value="">Elige</option><option>put up with</option>
+<option>throughout</option>
+<option>break down</option></select><button onclick="check('q82',"put up with",'f82',"put up with = soportar")">Comprobar</button><button onclick="speak("I can't put up with the noise.")">🔊 SPEAK</button><div id="f82" class="feedback"></div></div>
+<div class="exercise" data-phase="FASE 5 · DETECTIVE DE SIGNIFICADOS"><div class="eng"><span class="visual">🕵️</span> <b>83.</b> ¿Qué expresión significa: <b>hacerse cargo / tomar el control</b>?</div><br><select id="q83"><option value="">Elige</option><option>take over</option>
+<option>throughout</option>
+<option>go back</option></select><button onclick="check('q83',"take over",'f83',"take over = hacerse cargo")">Comprobar</button><button onclick="speak("A young manager took over the company.")">🔊 SPEAK</button><div id="f83" class="feedback"></div></div>
+<div class="exercise" data-phase="FASE 5 · DETECTIVE DE SIGNIFICADOS"><div class="eng"><span class="visual">🕵️</span> <b>84.</b> ¿Qué expresión significa: <b>dar la vuelta / volver atrás</b>?</div><br><select id="q84"><option value="">Elige</option><option>turn back</option>
+<option>throughout</option>
+<option>come across</option></select><button onclick="check('q84',"turn back",'f84',"turn back = volver atr\u00e1s")">Comprobar</button><button onclick="speak("We turned back because the road was dangerous.")">🔊 SPEAK</button><div id="f84" class="feedback"></div></div>
+<div class="exercise" data-phase="FASE 5 · DETECTIVE DE SIGNIFICADOS"><div class="eng"><span class="visual">🕵️</span> <b>85.</b> ¿Qué expresión significa: <b>rechazar</b>?</div><br><select id="q85"><option value="">Elige</option><option>turn down</option>
+<option>throughout</option>
+<option>get out of the way</option></select><button onclick="check('q85',"turn down",'f85',"turn down = rechazar")">Comprobar</button><button onclick="speak("He turned down the invitation.")">🔊 SPEAK</button><div id="f85" class="feedback"></div></div>
+<div class="exercise" data-phase="FASE 5 · DETECTIVE DE SIGNIFICADOS"><div class="eng"><span class="visual">🕵️</span> <b>86.</b> ¿Qué expresión significa: <b>aparecer / subir el volumen</b>?</div><br><select id="q86"><option value="">Elige</option><option>turn up</option>
+<option>throughout</option>
+<option>way before</option></select><button onclick="check('q86',"turn up",'f86',"turn up = subir el volumen / aparecer")">Comprobar</button><button onclick="speak("Please turn up the music.")">🔊 SPEAK</button><div id="f86" class="feedback"></div></div>
+<div class="exercise" data-phase="FASE 5 · DETECTIVE DE SIGNIFICADOS"><div class="eng"><span class="visual">🕵️</span> <b>87.</b> ¿Qué expresión significa: <b>averiarse / romperse</b>?</div><br><select id="q87"><option value="">Elige</option><option>break down</option>
+<option>throughout</option>
+<option>throughout</option></select><button onclick="check('q87',"break down",'f87',"break down = averiarse")">Comprobar</button><button onclick="speak("My car broke down yesterday.")">🔊 SPEAK</button><div id="f87" class="feedback"></div></div>
+<div class="exercise" data-phase="FASE 5 · DETECTIVE DE SIGNIFICADOS"><div class="eng"><span class="visual">🕵️</span> <b>88.</b> ¿Qué expresión significa: <b>volver</b>?</div><br><select id="q88"><option value="">Elige</option><option>go back</option>
+<option>throughout</option>
+<option>get across</option></select><button onclick="check('q88',"go back",'f88',"go back = volver")">Comprobar</button><button onclick="speak("I want to go back to my hometown.")">🔊 SPEAK</button><div id="f88" class="feedback"></div></div>
+<div class="exercise" data-phase="FASE 5 · DETECTIVE DE SIGNIFICADOS"><div class="eng"><span class="visual">🕵️</span> <b>89.</b> ¿Qué expresión significa: <b>encontrar por casualidad</b>?</div><br><select id="q89"><option value="">Elige</option><option>come across</option>
+<option>throughout</option>
+<option>get ahead</option></select><button onclick="check('q89',"come across",'f89',"come across = encontrar por casualidad")">Comprobar</button><button onclick="speak("I came across an old photo yesterday.")">🔊 SPEAK</button><div id="f89" class="feedback"></div></div>
+<div class="exercise" data-phase="FASE 5 · DETECTIVE DE SIGNIFICADOS"><div class="eng"><span class="visual">🕵️</span> <b>90.</b> ¿Qué expresión significa: <b>apartarse / quitarse de en medio</b>?</div><br><select id="q90"><option value="">Elige</option><option>get out of the way</option>
+<option>throughout</option>
+<option>get along</option></select><button onclick="check('q90',"get out of the way",'f90',"get out of the way = apartarse")">Comprobar</button><button onclick="speak("The cyclist got out of the way quickly.")">🔊 SPEAK</button><div id="f90" class="feedback"></div></div>
+</div>
+<div class="card"><div class="phase">FASE 6 · CORRIGE ERRORES</div>
+<div class="exercise" data-phase="FASE 6 · CORRIGE ERRORES"><div class="eng"><span class="visual">🛠️</span> <b>91.</b> Corrige la frase:<br>❌ He turned up the invitation.</div><br><input id="q91" autocomplete="off" placeholder="Escribe la frase correcta"><button onclick="check('q91',"He turned down the invitation.",'f91',"turn down = rechazar")">Comprobar</button><button onclick="speak("He turned down the invitation.")">🔊 SPEAK</button><div id="f91" class="feedback"></div></div>
+<div class="exercise" data-phase="FASE 6 · CORRIGE ERRORES"><div class="eng"><span class="visual">🛠️</span> <b>92.</b> Corrige la frase:<br>❌ My car broke up yesterday.</div><br><input id="q92" autocomplete="off" placeholder="Escribe la frase correcta"><button onclick="check('q92',"My car broke down yesterday.",'f92',"break down = averiarse")">Comprobar</button><button onclick="speak("My car broke down yesterday.")">🔊 SPEAK</button><div id="f92" class="feedback"></div></div>
+<div class="exercise" data-phase="FASE 6 · CORRIGE ERRORES"><div class="eng"><span class="visual">🛠️</span> <b>93.</b> Corrige la frase:<br>❌ I can't put up the noise.</div><br><input id="q93" autocomplete="off" placeholder="Escribe la frase correcta"><button onclick="check('q93',"I can't put up with the noise.",'f93',"put up with = soportar")">Comprobar</button><button onclick="speak("I can't put up with the noise.")">🔊 SPEAK</button><div id="f93" class="feedback"></div></div>
+<div class="exercise" data-phase="FASE 6 · CORRIGE ERRORES"><div class="eng"><span class="visual">🛠️</span> <b>94.</b> Corrige la frase:<br>❌ We get away very well.</div><br><input id="q94" autocomplete="off" placeholder="Escribe la frase correcta"><button onclick="check('q94',"We get along very well.",'f94',"get along = llevarse bien")">Comprobar</button><button onclick="speak("We get along very well.")">🔊 SPEAK</button><div id="f94" class="feedback"></div></div>
+<div class="exercise" data-phase="FASE 6 · CORRIGE ERRORES"><div class="eng"><span class="visual">🛠️</span> <b>95.</b> Corrige la frase:<br>❌ She put down the meeting.</div><br><input id="q95" autocomplete="off" placeholder="Escribe la frase correcta"><button onclick="check('q95',"She put off the meeting.",'f95',"put off = posponer")">Comprobar</button><button onclick="speak("She put off the meeting.")">🔊 SPEAK</button><div id="f95" class="feedback"></div></div>
+<div class="exercise" data-phase="FASE 6 · CORRIGE ERRORES"><div class="eng"><span class="visual">🛠️</span> <b>96.</b> Corrige la frase:<br>❌ They gave up free food.</div><br><input id="q96" autocomplete="off" placeholder="Escribe la frase correcta"><button onclick="check('q96',"They gave away free food.",'f96',"give away = regalar")">Comprobar</button><button onclick="speak("They gave away free food.")">🔊 SPEAK</button><div id="f96" class="feedback"></div></div>
+<div class="exercise" data-phase="FASE 6 · CORRIGE ERRORES"><div class="eng"><span class="visual">🛠️</span> <b>97.</b> Corrige la frase:<br>❌ Nobody should look down other cultures.</div><br><input id="q97" autocomplete="off" placeholder="Escribe la frase correcta"><button onclick="check('q97',"Nobody should look down on other cultures.",'f97',"look down on = menospreciar")">Comprobar</button><button onclick="speak("Nobody should look down on other cultures.")">🔊 SPEAK</button><div id="f97" class="feedback"></div></div>
+<div class="exercise" data-phase="FASE 6 · CORRIGE ERRORES"><div class="eng"><span class="visual">🛠️</span> <b>98.</b> Corrige la frase:<br>❌ She took off the company.</div><br><input id="q98" autocomplete="off" placeholder="Escribe la frase correcta"><button onclick="check('q98',"She took over the company.",'f98',"take over = hacerse cargo")">Comprobar</button><button onclick="speak("She took over the company.")">🔊 SPEAK</button><div id="f98" class="feedback"></div></div>
+<div class="exercise" data-phase="FASE 6 · CORRIGE ERRORES"><div class="eng"><span class="visual">🛠️</span> <b>99.</b> Corrige la frase:<br>❌ We came away an old photo.</div><br><input id="q99" autocomplete="off" placeholder="Escribe la frase correcta"><button onclick="check('q99',"We came across an old photo.",'f99',"come across = encontrar casualmente")">Comprobar</button><button onclick="speak("We came across an old photo.")">🔊 SPEAK</button><div id="f99" class="feedback"></div></div>
+<div class="exercise" data-phase="FASE 6 · CORRIGE ERRORES"><div class="eng"><span class="visual">🛠️</span> <b>100.</b> Corrige la frase:<br>❌ I want to go away to my hometown.</div><br><input id="q100" autocomplete="off" placeholder="Escribe la frase correcta"><button onclick="check('q100',"I want to go back to my hometown.",'f100',"go back = volver")">Comprobar</button><button onclick="speak("I want to go back to my hometown.")">🔊 SPEAK</button><div id="f100" class="feedback"></div></div>
+<div class="exercise" data-phase="FASE 6 · CORRIGE ERRORES"><div class="eng"><span class="visual">🛠️</span> <b>101.</b> Corrige la frase:<br>❌ He got across from prison.</div><br><input id="q101" autocomplete="off" placeholder="Escribe la frase correcta"><button onclick="check('q101',"He got away from prison.",'f101',"get away = escapar")">Comprobar</button><button onclick="speak("He got away from prison.")">🔊 SPEAK</button><div id="f101" class="feedback"></div></div>
+<div class="exercise" data-phase="FASE 6 · CORRIGE ERRORES"><div class="eng"><span class="visual">🛠️</span> <b>102.</b> Corrige la frase:<br>❌ Please turn down the music. I can't hear it.</div><br><input id="q102" autocomplete="off" placeholder="Escribe la frase correcta"><button onclick="check('q102',"Please turn up the music. I can't hear it.",'f102',"turn up = subir volumen")">Comprobar</button><button onclick="speak("Please turn up the music. I can't hear it.")">🔊 SPEAK</button><div id="f102" class="feedback"></div></div>
+<div class="exercise" data-phase="FASE 6 · CORRIGE ERRORES"><div class="eng"><span class="visual">🛠️</span> <b>103.</b> Corrige la frase:<br>❌ They lived there way throughout Europeans arrived.</div><br><input id="q103" autocomplete="off" placeholder="Escribe la frase correcta"><button onclick="check('q103',"They lived there way before Europeans arrived.",'f103',"way before = mucho antes")">Comprobar</button><button onclick="speak("They lived there way before Europeans arrived.")">🔊 SPEAK</button><div id="f103" class="feedback"></div></div>
+<div class="exercise" data-phase="FASE 6 · CORRIGE ERRORES"><div class="eng"><span class="visual">🛠️</span> <b>104.</b> Corrige la frase:<br>❌ English is spoken before the world.</div><br><input id="q104" autocomplete="off" placeholder="Escribe la frase correcta"><button onclick="check('q104',"English is spoken throughout the world.",'f104',"throughout = en todo")">Comprobar</button><button onclick="speak("English is spoken throughout the world.")">🔊 SPEAK</button><div id="f104" class="feedback"></div></div>
+<div class="exercise" data-phase="FASE 6 · CORRIGE ERRORES"><div class="eng"><span class="visual">🛠️</span> <b>105.</b> Corrige la frase:<br>❌ The teacher got ahead the idea clearly.</div><br><input id="q105" autocomplete="off" placeholder="Escribe la frase correcta"><button onclick="check('q105',"The teacher got across the idea clearly.",'f105',"get across = transmitir")">Comprobar</button><button onclick="speak("The teacher got across the idea clearly.")">🔊 SPEAK</button><div id="f105" class="feedback"></div></div>
+<div class="exercise" data-phase="FASE 6 · CORRIGE ERRORES"><div class="eng"><span class="visual">🛠️</span> <b>106.</b> Corrige la frase:<br>❌ She wants to get along in her career.</div><br><input id="q106" autocomplete="off" placeholder="Escribe la frase correcta"><button onclick="check('q106',"She wants to get ahead in her career.",'f106',"get ahead = avanzar")">Comprobar</button><button onclick="speak("She wants to get ahead in her career.")">🔊 SPEAK</button><div id="f106" class="feedback"></div></div>
+<div class="exercise" data-phase="FASE 6 · CORRIGE ERRORES"><div class="eng"><span class="visual">🛠️</span> <b>107.</b> Corrige la frase:<br>❌ The driver got out of the down.</div><br><input id="q107" autocomplete="off" placeholder="Escribe la frase correcta"><button onclick="check('q107',"The driver got out of the way.",'f107',"get out of the way = apartarse")">Comprobar</button><button onclick="speak("The driver got out of the way.")">🔊 SPEAK</button><div id="f107" class="feedback"></div></div>
+<div class="exercise" data-phase="FASE 6 · CORRIGE ERRORES"><div class="eng"><span class="visual">🛠️</span> <b>108.</b> Corrige la frase:<br>❌ We turned over because it was dangerous.</div><br><input id="q108" autocomplete="off" placeholder="Escribe la frase correcta"><button onclick="check('q108',"We turned back because it was dangerous.",'f108',"turn back = volver atr\u00e1s")">Comprobar</button><button onclick="speak("We turned back because it was dangerous.")">🔊 SPEAK</button><div id="f108" class="feedback"></div></div>
+</div>
+
+
+<div class="card">
+<h2>Errores frecuentes</h2>
+<div id="errors" class="errorBox">Todavía no hay errores guardados.</div>
+</div>
+
+<div class="card">
+<h2>Enviar nota y errores</h2>
+<p>Nota actual: <b><span id="finalGrade">0</span>/10</b></p>
+<p class="small">Pulsa primero “Copiar nota + errores” y después abre el formulario para pegarlo.</p>
+<button onclick="copyResults()">📋 Copiar nota + errores</button>
+<a href="https://docs.google.com/forms/d/e/1FAIpQLScfHbHeEAH1wpZ0u7g0OLh34jcnWnDoEouy_uBKHiEGkePkKA/viewform?usp=header" target="_blank"><button class="finalbtn">📨 Enviar al Google Form</button></a>
+</div>
+
+</div>
+
+<script>
+let score=0;
+const total=108;
+const completed={};
+let errors=[];
+
+function normalize(text){
+  return String(text).toLowerCase().trim().replace(/[.?!]/g,'').replace(/\s+/g,' ');
+}
+
+function updateScore(){
+  const done=Object.keys(completed).length;
+  const grade=Math.min(10,((done/total)*10).toFixed(1));
+  document.getElementById('score').innerText=score;
+  document.getElementById('grade').innerText=grade;
+  document.getElementById('finalGrade').innerText=grade;
+  document.getElementById('done').innerText=done;
+  document.getElementById('progressfill').style.width=((done/total)*100)+'%';
+}
+
+function check(inputId, correct, feedbackId, explanation){
+  const element=document.getElementById(inputId);
+  const user=normalize(element.value);
+  const answer=normalize(correct);
+  const feedback=document.getElementById(feedbackId);
+  if(user===answer){
+    feedback.innerHTML='✅ Correcto';
+    feedback.className='feedback good';
+    if(!completed[inputId]){
+      score+=10;
+      completed[inputId]=true;
+    }
+    updateScore();
+  }else{
+    feedback.innerHTML='❌ Incorrecto.<br>✔ Respuesta correcta: '+correct+'<br>💡 '+explanation;
+    feedback.className='feedback bad';
+    errors.push('Actividad '+inputId.replace('q','')+': '+correct+' → '+explanation);
+    updateErrors();
+  }
+}
+
+function updateErrors(){
+  const box=document.getElementById('errors');
+  if(errors.length===0){
+    box.innerHTML='Todavía no hay errores guardados.';
+  }else{
+    box.innerHTML='<ul>'+errors.map(e=>'<li>'+e+'</li>').join('')+'</ul>';
+  }
+}
+
+function toggleEsp(id){
+  document.getElementById(id).classList.toggle('hiddenEsp');
+}
+
+function speak(text){
+  const utterance=new SpeechSynthesisUtterance(text);
+  utterance.lang='en-GB';
+  utterance.rate=0.9;
+  speechSynthesis.speak(utterance);
+}
+
+function copyResults(){
+  const grade=document.getElementById('finalGrade').innerText;
+  const text='Nota Natalia: '+grade+'/10\nPuntos: '+score+'\nActividades realizadas: '+Object.keys(completed).length+'/108\nErrores:\n'+(errors.length?errors.join('\n'):'Sin errores registrados');
+  navigator.clipboard.writeText(text);
+  alert('Nota y errores copiados. Ahora pégalos en el Google Form.');
+}
+
+function resetAll(){
+  score=0;
+  errors=[];
+  for(const k in completed) delete completed[k];
+  document.querySelectorAll('.feedback').forEach(f=>{f.innerHTML=''; f.className='feedback';});
+  document.querySelectorAll('input').forEach(i=>i.value='');
+  document.querySelectorAll('select').forEach(s=>s.value='');
+  updateErrors();
+  updateScore();
+}
+</script>
+</body>
+</html>
